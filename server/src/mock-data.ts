@@ -1,4 +1,4 @@
-import { Character } from "./model.js";
+import { Character } from "./db/models/index.js";
 
 
 export const characters: Character[] = [

@@ -9,13 +9,4 @@ export interface Character {
   bestSentence: string;
 }
 
-export const createEmptyCharacter = (): Character => ({
-  id: '',
-  name: '',
-  status: '',
-  species: '',
-  gender: '',
-  origin: '',
-  picture: '',
-  bestSentence: '',
-});
+

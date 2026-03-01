@@ -29,6 +29,8 @@
     "@mui/material": "^7.3.8",
     "axios": "^1.13.5",
     "formik": "^2.4.9",
+    "graphql": "^16.13.0",
+    "graphql-http": "^1.22.4",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "react-router-dom": "^7.13.0"
