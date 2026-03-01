@@ -5,3 +5,4 @@ export const getCharacter = async (id: string): Promise<Character> => {
   const data = await response.json();
   return data;
 };
+

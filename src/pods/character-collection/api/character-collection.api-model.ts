@@ -18,3 +18,21 @@ export interface CharacterEntityApi {
   url: string;
   created: string;
 }
+
+export interface CharacterCollectionApi {
+  info: {
+    count: number;
+    pages: number;
+    next: string | null;
+    prev: string | null;
+  };
+  results: CharacterEntityApi[];
+}
+
+export interface CharacterFilters {
+  name?: string;
+  status?: string;
+  species?: string;
+  type?: string;
+  gender?: string;
+}
